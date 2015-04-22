@@ -1,19 +1,19 @@
 Welcome to the pb138-salary-statistics wiki!
 
-# Členové týmu
+## Členové týmu
 
-## Václav Štěbra
-
-- todo
-
-## Filip Bittara
+### Václav Štěbra
 
 - todo
 
-## Vladimír Jarabica
+### Filip Bittara
 
 - todo
 
-## Tomáš Milota
+### Vladimír Jarabica
+
+- todo
+
+### Tomáš Milota
 
 - todo
