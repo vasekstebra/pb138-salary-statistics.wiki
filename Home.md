@@ -3,6 +3,9 @@ Cieľom projektu je vytvoriť webový portál, ktorý umožní získať prehľad
 
 Dáta sú čerpané z verejne dostupných databáz štatistických úradov.  
 Projekt je riešený v rámci predmetu PB138: Moderné značkovacie jazyky a ich aplikácia na Fakulte informatiky Masarykovej univerzity v Brne.
+
+#### Internetova stranka projektu
+http://vaclavstebra.github.io/pb138-salary-statistics/
  
 ### Členovia týmu 
 - **Václav Štěbra**
