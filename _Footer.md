@@ -1,1 +1,0 @@
-[Vladimír Jarabica Záverečná Práca](pb138-salary-statistics/VladimirJarabicaZaverecnaPraca.xml)
