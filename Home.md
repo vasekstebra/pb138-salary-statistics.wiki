@@ -32,3 +32,5 @@ http://vaclavstebra.github.io/pb138-salary-statistics/
 
 ### Záverečné práca
 -[Vladimír Jarabica Záverečná práca](https://github.com/VaclavStebra/pb138-salary-statistics/blob/master/VladimirJarabicaZaverecnaPraca.xml)
+
+-[Václav Štěbra Závěrečná práce](https://github.com/VaclavStebra/pb138-salary-statistics/blob/master/SalaryStatistics/VaclavStebraZaverecnaZprava.xml)
