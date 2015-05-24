@@ -29,3 +29,5 @@ http://vaclavstebra.github.io/pb138-salary-statistics/
   - písať dokumentáciu
   - dohliadať na priebeh
   - všetkým pomáhať  
+
+[Vladimír Jarabica Záverečná práca](pb138-salary-statistics/VladimirJarabicaZaverecnaPraca.xml)
