@@ -1,3 +1,6 @@
+Text dostupný aj na internetovej stránke projektu:
+http://vaclavstebra.github.io/pb138-salary-statistics/
+
 ### Návrh aplikácie
 Webový portál ponúka porovnanie štatistických údajov platov v období definovanom používateľom, ktoré sú rozdelené do piatich hlavných kategórií – platy podľa vekovej skupiny, dosiahnutého vzdelania, regiónu, prevažujúcej činnosti (SK NACE a CZ-NACE) a hlavných tried klasifikácie zamestnania (SK ISCO a CZ-ISCO). Tieto je možné ďalej filtrovať na základe krajiny a obdobia.  
 Používateľ má možnosť takto vzniknuté skupiny porovnávať medzi sebou na základe ich zobrazenia v tabuľke alebo grafom. Je dostupných niekoľko typov grafov pre čo najväčšiu užívateľskú prívetivosť.
@@ -14,3 +17,9 @@ Bližší pohľad na **Model** vrstvu:
 
 Bližší pohľad na **Controller** vrstvu:
 ![Controller layer](http://vaclavstebra.github.io/pb138-salary-statistics/images/Controller.png)
+
+Bližší pohľad na **Parsery**:
+![Parsers](http://vaclavstebra.github.io/pb138-salary-statistics/images/Parser.png)
+
+Celkový prehľad riešenia:
+![Parsers](http://vaclavstebra.github.io/pb138-salary-statistics/images/Overview.png)
