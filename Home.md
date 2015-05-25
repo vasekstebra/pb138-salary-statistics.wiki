@@ -4,7 +4,7 @@ Cieľom projektu je vytvoriť webový portál, ktorý umožní získať prehľad
 Dáta sú čerpané z verejne dostupných databáz štatistických úradov.  
 Projekt je riešený v rámci predmetu PB138: Moderné značkovacie jazyky a ich aplikácia na Fakulte informatiky Masarykovej univerzity v Brne.
 
-#### Internetova stranka projektu
+#### Internetová stránka projektu
 http://vaclavstebra.github.io/pb138-salary-statistics/
  
 ### Členovia týmu 
@@ -30,9 +30,8 @@ http://vaclavstebra.github.io/pb138-salary-statistics/
   - dohliadať na priebeh
   - všetkým pomáhať  
 
-### Záverečné práca
--[Vladimír Jarabica Záverečná práca](https://github.com/VaclavStebra/pb138-salary-statistics/blob/master/VladimirJarabicaZaverecnaPraca.xml)
-
--[Václav Štěbra Závěrečná práce](https://github.com/VaclavStebra/pb138-salary-statistics/blob/master/SalaryStatistics/VaclavStebraZaverecnaZprava.xml)
-
--[Tomáš Milota Záverečná práca](https://github.com/VaclavStebra/pb138-salary-statistics/blob/master/SalaryStatistics/SalaryStatistics-ejb/TomasMilotaZaverecnaSprava.xml)
+### Záverečné práce
+- [Vladimír Jarabica Záverečná práca](https://github.com/VaclavStebra/pb138-salary-statistics/blob/master/VladimirJarabicaZaverecnaPraca.xml)
+- [Václav Štěbra Závěrečná práce](https://github.com/VaclavStebra/pb138-salary-statistics/blob/master/SalaryStatistics/VaclavStebraZaverecnaZprava.xml)
+- [Tomáš Milota Záverečná práca](https://github.com/VaclavStebra/pb138-salary-statistics/blob/master/SalaryStatistics/SalaryStatistics-ejb/TomasMilotaZaverecnaSprava.xml)
+- [Filip Bittara Záverečná práca](https://github.com/VaclavStebra/pb138-salary-statistics/blob/master/SalaryStatistics/FilipBittaraZaverecnaSprava.xml)
